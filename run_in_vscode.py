@@ -7,7 +7,7 @@ MODEL_PATH = 'best.pt'
 
 # Change this to your test video file
 # To use your webcam or RPi camera, change this to 0
-VIDEO_SOURCE = 'my_test_video.mp4' 
+VIDEO_SOURCE = 'tfootage.mp4' 
 # ---------------------
 
 print(f"Loading model from {MODEL_PATH}...")
